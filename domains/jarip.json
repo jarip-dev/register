@@ -7,13 +7,3 @@
     "A": ["147.93.101.170"]
   }
 }
-
-{
-  "owner": {
-    "username": "jarip-dev",
-    "email": "jaripikbal7719@gmail.com"
-  },
-  "records": {
-    "CNAME": "jarip.is-a.dev"
-  }
-}
